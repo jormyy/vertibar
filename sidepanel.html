@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VertiBar</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="panel-header">
+    <div class="header-brand">
+      <span class="brand-icon">▣</span>
+      <span class="brand-text">VertiBar</span>
+    </div>
+    <button class="btn-new-tab" id="newTabBtn" title="New Tab">
+      <span>+</span>
+    </button>
+  </header>
+
+  <div class="search-container">
+    <div class="search-wrapper">
+      <span class="search-icon">⌕</span>
+      <input type="text" id="searchInput" placeholder="Filter tabs..." autocomplete="off">
+      <span class="search-count" id="searchCount"></span>
+    </div>
+  </div>
+
+  <div class="tabs-container" id="tabsContainer">
+    <div class="tabs-list" id="tabsList"></div>
+  </div>
+
+  <footer class="panel-footer">
+    <span class="footer-info" id="footerInfo"></span>
+  </footer>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
